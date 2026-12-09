@@ -24,7 +24,7 @@ label start:
 
     # These display lines of dialogue.
 
-    e "You've created a new Ren'Py game."
+    e "I don’t.. know—Okay look, this older guy, rings, got some gray strands.. he never told me his name, but he needed a waitress. As stated in the.. paper."
 
     e "Once you add a story, pictures, and music, you can release it to the world!"
 

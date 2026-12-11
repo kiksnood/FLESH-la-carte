@@ -99,15 +99,18 @@ screen say(who, what):
 
     window:
         id "window"
-
-        if who is not None:
-
-            window:
-                id "namebox"
-                style "namebox"
-                text who id "who"
-
         text what id "what"
+
+    if who == "Bonnie":
+        add "images/UX_UI/NAMECARDS/BONNIE_NAMECARD.png"
+
+    elif who is not None:
+        window:
+            id "namebox"
+            style "namebox"
+            text who id "who"
+
+
 
 
     ## If there's a side image, display it above the text. Do not display on the

@@ -69,7 +69,12 @@ define gui.interface_text_font = "DejaVuSans.ttf"
 define gui.text_size = 39
 
 ## The size of character names.
-define gui.name_text_size = 0
+define gui.name_text_size = 1
+style say_label:
+    size 1
+
+style say_who_window:
+    padding (0, 0)
 
 ## The size of text in the game's user interface.
 define gui.interface_text_size = 33

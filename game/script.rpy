@@ -15,11 +15,9 @@ label start:
 
     scene screen_hd
 
-    show bonny concerned onlayer bonnie:
-        xpos(-80)
+    show bonny concerned
 
-    show bonny namebox onlayer namebox:
-        pos(-180, -110)
+    show bonny namebox onlayer namebox
 
     b "I don't.. know-Okay look, this older guy, rings, got some gray strands.. he never told me his name, but he needed a waitress. As stated in the.. paper."
 
